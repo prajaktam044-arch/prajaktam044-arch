@@ -1,16 +1,34 @@
-## Hi there 👋
+Hi, I'm Prajakta Mane! 👋
 
-<!--
-**prajaktam044-arch/prajaktam044-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst | BSc Computer Science
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Computer Science student with an interest in Data Analytics. I enjoy working with data, solving problems, and discovering meaningful insights.
+
+🛠️ Technical Skills
+
+- SQL: MySQL, Joins, Subqueries
+- Python: Basics, Pandas, Data Analysis
+- Microsoft Excel: Data Cleaning, Pivot Tables
+- Power BI: Data Visualization, Dashboards
+
+📂 My Projects
+
+- SQL Insurance Database Analysis
+- SQL Business Queries
+- Python Data Analysis
+
+🌱 Currently Learning
+
+- Advanced SQL
+- Power BI
+- Data Analytics
+
+🎯 Career Goal
+
+Looking for an entry-level Data Analyst opportunity where I can apply my technical skills, learn new technologies, and grow professionally.
+
+📫 Connect With Me
+
+- GitHub: "My GitHub Profile" (https://github.com/)
